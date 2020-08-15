@@ -1,4 +1,4 @@
-# [Duration(IDuration,bool)](Duration(IDuration,bool)) Constructor
+# [Duration](Duration)(IDuration,bool) Constructor
 
 **Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)  
 **Assembly**:  CW.Soloist.CompositionService.dll
