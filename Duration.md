@@ -29,8 +29,8 @@ so for example, a duration instance of 2/4 is equivalent to 1/2.
 ## Constructors
 Signature                                             |  Description   
 ------------------------------------------------------| ---------------------------------
-[Duration(byte,byte,bool)](Duration(byte,byte,bool))  | Construct a duration based on a numerator and a denominator.
-[Duration(IDuration,bool)](Duration(IDuration,bool))  | Construct a duration based on an existing duration. 
+[Duration(byte,byte,bool)](Duration(byte,byte,bool))  | Constructs a duration based on a numerator and a denominator.
+[Duration(IDuration,bool)](Duration(IDuration,bool))  | Constructs a duration based on an existing duration. 
 
 
 ***
