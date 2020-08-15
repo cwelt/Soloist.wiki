@@ -38,8 +38,8 @@ Property Name                        | Type    | Description
 ## Methods
 Method Name                    | Return Type | Description   
 -------------------------------| ------------|---------------------------------------------------------------------------------------------------------
-[Add](IDuration.Add)           | [IDuration](IDuration)   | Adds the given duration to this duration, and returns the sum.
-[Subtract](IDuration.Subtract) | [IDuration](IDuration)   | Subtracts the given duration from this duration, and returns the difference. 
-[IsDenominatorPowerOfTwo ](IDuration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
+[Add](Duration.Add)           | [IDuration](IDuration)   | Adds the given duration to this duration, and returns the sum.
+[Subtract](Duration.Subtract) | [IDuration](IDuration)   | Subtracts the given duration from this duration, and returns the difference. 
+[IsDenominatorPowerOfTwo ](Duration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
 
 
