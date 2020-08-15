@@ -21,11 +21,11 @@ Duration of notes and chords are calculated as the quotient of the nominator div
 so for example, a duration instance of 2/4 is equivalent to 1/2. 
 
 ## Constructors
-Signature                            |  Description   
--------------------------------------| ---------------------------------
-[Duration(byte,byte,bool)](Duration(byte,byte,bool))   | Number of beats in the duration.
-[Denominator](IDuration.Denominator)  | Length of the beat in relation to a whole note duration.
-[Fraction](IDuration.Fraction)        | Quotient of the division of the duration's numerator by the duration's denominator.
+Signature                                             |  Description   
+------------------------------------------------------| ---------------------------------
+[Duration(byte,byte,bool)](Duration(byte,byte,bool))  | Construct a duration based on a numerator and a denominator.
+[Duration(IDuration,bool)](Duration(IDuration,bool))  | Construct a duration based on an existing duration. 
+
 
 ## Properties 
 Property Name                        | Type    | Description   
