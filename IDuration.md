@@ -25,7 +25,7 @@ Property Name                        | Type    | Description
 -------------------------------------| --------|---------------------------------
 [Numerator](IDuration.Numerator)     | byte    | Number of beats in the duration.
 [Denominator](IDuration.Denominator) | byte    | Length of the beat in relation to a whole note duration.
-[Fraction](IDuration.Fraction)       | float   | Quotient of the division of the duration's numerator by the duration's denominator
+[Fraction](IDuration.Fraction)       | float   | Quotient of the division of the duration's numerator by the duration's denominator.
 
 
 ## Methods
