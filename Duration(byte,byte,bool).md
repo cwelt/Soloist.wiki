@@ -1,10 +1,10 @@
-# [Duration(byte,byte,bool)](Duration(byte,byte,bool)) Constructor
+# [Duration](Duration)(byte,byte,bool) Constructor
 
 **Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)  
 **Assembly**:  CW.Soloist.CompositionService.dll
 
 ## Summary 
-Copy constructor: constructs an [IDuration](IDuration) instance   
+Copy constructor: constructs a [Duration](Duration) instance   
 based on the given **numerator** and **denominator** parameter values. 
 
 ## Source Code 
