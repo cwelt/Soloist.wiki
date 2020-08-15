@@ -1,1 +1,1 @@
-Soloist &copy Chanan Welt
+&copy; Chanan Welt - Soloist
