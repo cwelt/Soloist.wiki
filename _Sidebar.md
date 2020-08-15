@@ -3,7 +3,7 @@
 * Design
   * Business Logical Layer (CW.Soloist.CompositionService)
     * Duration Representation 
-      * IDuration
+      * [IDuration](IDuration)
       * Duration 
   * Data Access Layer 
   * Presentation Layer  
