@@ -1,4 +1,4 @@
-# [IDuration](IDuration).IsDenominatorPowerOfTwoMethod
+# [IDuration](IDuration).IsDenominatorPowerOfTwo Method
 
 **Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)  
 **Assembly**:  CW.Soloist.CompositionService.dll
