@@ -1,7 +1,9 @@
 # [Duration](Duration) Class
 
-**Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)
+**Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)  
 **Assembly**:  CW.Soloist.CompositionService.dll
+
+***
 
 ## Summary 
 Represents a duration of a musical component such as a note or chord. 
@@ -9,7 +11,9 @@ Represents a duration of a musical component such as a note or chord.
 ```C#
 internal class Duration : IDuration
 ```
-### Implements [IDuration](IDuration)
+#### Implements [IDuration](IDuration)
+
+***
 
 ## Remarks 
 Each duration is assembled of two properties:   
@@ -20,12 +24,16 @@ For example, a chord which is played over half a bar, would have a duration of 1
 Duration of notes and chords are calculated as the quotient of the nominator divided by the denominator,   
 so for example, a duration instance of 2/4 is equivalent to 1/2. 
 
+***
+
 ## Constructors
 Signature                                             |  Description   
 ------------------------------------------------------| ---------------------------------
 [Duration(byte,byte,bool)](Duration(byte,byte,bool))  | Construct a duration based on a numerator and a denominator.
 [Duration(IDuration,bool)](Duration(IDuration,bool))  | Construct a duration based on an existing duration. 
 
+
+***
 
 ## Properties 
 Property Name                        | Type    | Description   
@@ -35,11 +43,15 @@ Property Name                        | Type    | Description
 [Fraction](IDuration.Fraction)       | float   | Quotient of the division of the duration's numerator by the duration's denominator.
 
 
+***
+
 ## Methods
 Method Name                    | Return Type | Description   
 -------------------------------| ------------|---------------------------------------------------------------------------------------------------------
 [Add](Duration.Add)           | [IDuration](IDuration)   | Adds the given duration to this duration, and returns the sum.
 [Subtract](Duration.Subtract) | [IDuration](IDuration)   | Subtracts the given duration from this duration, and returns the difference. 
-[IsDenominatorPowerOfTwo ](Duration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
+[IsDenominatorPowerOfTwo](Duration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
+[ToString](Duration.ToString) | string | Returns a string that represents the current duration. 
+[GreatestCommonDivisor](Duration.GreatestCommonDivisor) | int | Returns GCD of two given natural numbers.
 
 
