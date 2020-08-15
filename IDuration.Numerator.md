@@ -1,4 +1,4 @@
-# IDuration.Numerator Property
+# [IDuration](IDuration).Numerator Property
 
 **Namespace**: CW.Soloist.CompositionService.MusicTheory  
 **Assembly**:  CW.Soloist.CompositionService.dll
