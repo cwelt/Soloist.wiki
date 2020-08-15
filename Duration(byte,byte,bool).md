@@ -28,6 +28,6 @@ public Duration(byte numerator = 1, byte denominator = 4, bool reduceToLowestTer
 ## Parameters
 Name                    | Type | Description   
 ------------------------| -----|--------------------------------
-**numerator**           | byte | the numerator of the duration.
-**denominator**         | byte | the denominator of the duration.
+**numerator**           | byte | The numerator of the duration.
+**denominator**         | byte | The denominator of the duration.
 **reduceToLowestTerms** | bool | Determines whether to reduce the numerator and denominator do their lowest terms.
