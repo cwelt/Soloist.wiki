@@ -1,0 +1,1 @@
+IDuration Inerface
