@@ -55,3 +55,9 @@ Method Name                    | Return Type | Description
 [GreatestCommonDivisor](Duration.GreatestCommonDivisor) | int | Returns GCD of two given natural numbers.
 
 
+***
+## Operators 
+This class overrides the following comparison operators: '<=', '>=', '<' and '>',  
+so these can be used to compare the length of a given duration instance to another.
+
+
