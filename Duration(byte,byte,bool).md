@@ -4,8 +4,7 @@
 **Assembly**:  CW.Soloist.CompositionService.dll
 
 ## Summary 
-Copy constructor: constructs a [Duration](Duration) instance   
-based on the given **numerator** and **denominator** parameter values. 
+Constructs a [Duration](Duration) instance based on the given **numerator** and **denominator** parameter values. 
 
 ## Source Code 
 ```C#
