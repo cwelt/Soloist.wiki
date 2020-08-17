@@ -34,7 +34,7 @@ In addition to the MIDI mapped values,
 this enumeration contains another two values for representing hold and rest notes:
 Enum Name  | Enum Value | Meaning 
 -----------| -----------|----------
-HoldNote   | 128        | A note that hold's it's preceding note's pitch value (makes the preceding note duration longer).
+HoldNote   | 128        | A note that hold's it's preceding note's pitch value (extends the preceding note's duration).
 RestNote   | -1         | A silent note (no notes are played during this note's duration).
 
 ***
