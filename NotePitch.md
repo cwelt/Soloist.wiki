@@ -6,7 +6,10 @@
 ***
 
 ## Summary 
-Represents a note pitch.   
+Represents a either note pitch, a hold-note, or a rest-note.
+
+***
+
 The pitch enumeration values in the range of [0-127] 
 are identical to the pitch values in the <a href="https://www.pvsm.ru/images/kak-ya-MIDI-klaviaturu-pisal.png">MIDI note-pitch mapping</a>:
 
@@ -26,39 +29,23 @@ MIDI Value | Note Name | Octave | Enum Name
 126        | F#        | 9      | FSharp9 
 127        | G         | 9      | G9 
 
-
-
-## Defintion
-```C#
-public interface IDuration
-```
+***
+In addition to the MIDI mapped values,     
+this enumeration contains another two values for representing hold notes and rest note:
+Enum Name  | Enum Value | Meaning 
+-----------| -----------|----------
+HoldNote   | 128        | A note that hold's it's preceding note's pitch value (makes the preceding note duration longer).
+RestNote   | -1         | A silent note (no notes are played during this note's duration).
 
 ***
 
 ## Remarks 
-Each duration is assembled of two properties:   
-[Numerator](IDuration.Numerator), which represents the number of beats in the duration,   
-and [Denominator](IDuration.Denominator), which represents the duration of a single beat, in relation to whole note duration.   
-For example, a chord which is played over half a bar, would have a duration of 1/2.  
-
-Duration of notes and chords are calculated as the quotient of the nominator divided by the denominator,   
-so for example, a duration instance of 2/4 is equivalent to 1/2. 
 
 ***
+- The enumeration names are sharp oriented.    
+**For example**: 'ASharp' instead of 'BFlat', but the pitch representations are of course equivalent.
+- The suffix of each enumeration pitch name represents the relative octave in the midi chart.    
+**For example**: 'A4' represents the pitch of A in the fourth octave with the frequency of 440 Hz.  
 
-## Properties 
-Property Name                        | Type    | Description   
--------------------------------------| --------|---------------------------------
-[Numerator](IDuration.Numerator)     | byte    | Number of beats in the duration.
-[Denominator](IDuration.Denominator) | byte    | Length of the beat in relation to a whole note duration.
-[Fraction](IDuration.Fraction)       | float   | Quotient of the division of the duration's numerator by the duration's denominator.
-
-***
-
-## Methods
-Method Name                    | Return Type | Description   
--------------------------------| ------------|---------------------------------------------------------------------------------------------------------
-[Add](IDuration.Add)           | [IDuration](IDuration)   | Adds the given duration to this duration, and returns the sum.
-[Subtract](IDuration.Subtract) | [IDuration](IDuration)   | Subtracts the given duration from this duration, and returns the difference. 
-[IsDenominatorPowerOfTwo ](IDuration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
+  
 
