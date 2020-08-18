@@ -20,4 +20,4 @@ and full fill the requested pitch range constraint.
 
 ## Remarks 
 There are two versions: one constraints the range in octave ordinal numbers,  
-and the other constraints the range with specific not pitches. 
+and the other constraints the range with specific note pitches. 
