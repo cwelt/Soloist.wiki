@@ -11,7 +11,7 @@ Each chord is represented by a chord [root](NoteName), a [chord type](ChordType)
 
 ## Defintion
 ```C#
-public interface INote
+public interface IChord
 {
     // properties 
     NoteName ChordRoot { get; }
@@ -33,3 +33,9 @@ Property Name | Type                   | Description
 ChordRoot     | [NoteName](NoteName)   | Name of the note which is the root of the chord. 
 ChordType     | [ChordType](ChordType) | The chord's type.
 Duration      | [IDuration](IDuration) | The chord's duration.
+
+## Methods
+Method Name                                  | Return Type                           | Description   
+---------------------------------------------| --------------------------------------|------------------------------------------------------
+[GetArpeggioNotes](IChord.GetArpeggioNotes)  | [IEnumerable\<NotePitch\>](NotePitch) | Returns notes that correspond to the given chord's *structure*.
+[GetScaleNotes](IChord.GetScaleNotes)        | [IEnumerable\<NotePitch\>](NotePitch) | Returns notes that of the *scale* mapped to the given chord. 
