@@ -9,6 +9,23 @@
 Represents a either note pitch, a hold-note, or a rest-note.
 
 ***
+## Definition
+```C#
+public enum NotePitch
+{
+   /* definition for all 128 note pitches */
+   ...  
+   C0,
+   CSharp0,
+   D, 
+   ... 
+   G9 
+
+   /* definition for special notes */
+   HoldNote = 128,
+   RestNote = -1
+}
+```
 
 The pitch enumeration values in the range of [0-127] 
 are identical to the pitch values in the <a href="https://www.pvsm.ru/images/kak-ya-MIDI-klaviaturu-pisal.png">MIDI note-pitch mapping</a>:
