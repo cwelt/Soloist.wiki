@@ -40,41 +40,28 @@ internal class Note: INote
 }
 ```
 
-
 ***
 
 ## Constructors
 Signature                                             |  Description   
 ------------------------------------------------------| ---------------------------------
-[Duration(byte,byte,bool)](Duration(byte,byte,bool))  | Constructs a duration based on a numerator and a denominator.
-[Duration(IDuration,bool)](Duration(IDuration,bool))  | Constructs a duration based on an existing duration. 
-
+[Note(NotePitch,IDuration](Note(NotePitch,IDuration)) | Constructs a note based on the given pitch and duration.
+[Note(NotePitch,byte,byte)](Note(NotePitch,byte,byte))| Constructs a notes based on the given pitch and duration's numerator and denominator.
+[Note(NotePitch)](Note(NotePitch))                    | Constructs a note based on the given pitch and a default duration.
 
 ***
 
 ## Properties 
-Property Name                        | Type    | Description   
--------------------------------------| --------|---------------------------------
-[Numerator](IDuration.Numerator)     | byte    | Number of beats in the duration.
-[Denominator](IDuration.Denominator) | byte    | Length of the beat in relation to a whole note duration.
-[Fraction](IDuration.Fraction)       | float   | Quotient of the division of the duration's numerator by the duration's denominator.
-
+Property Name | Type                   | Description   
+--------------| -----------------------|---------------------------------
+Name          | [NoteName](NoteName)   | The note's name (for example "A").
+Pitch         | [NotePitch](NotePitch) | The note's absolute pitch.
+Duration      | [IDuration](IDuration) | The note's duration.
 
 ***
 
 ## Methods
-Method Name                    | Return Type | Description   
--------------------------------| ------------|---------------------------------------------------------------------------------------------------------
-[Add](Duration.Add)           | [IDuration](IDuration)   | Adds the given duration to this duration, and returns the sum.
-[Subtract](Duration.Subtract) | [IDuration](IDuration)   | Subtracts the given duration from this duration, and returns the difference. 
-[IsDenominatorPowerOfTwo](Duration.IsDenominatorPowerOfTwo ) | bool | Determines whether this duration's denominator is a power of two or not.
-[ToString](Duration.ToString) | string | Returns a string that represents the current duration. 
-[GreatestCommonDivisor](Duration.GreatestCommonDivisor) | int | Returns GCD of two given natural numbers.
-
-
-***
-## Operators 
-This class overrides the following comparison operators: '<=', '>=', '<' and '>',  
-so these can be used to compare the length of a given duration instance to another.
-
-
+Method Name                                            | Return Type            | Description   
+-------------------------------------------------------| -----------------------|---------------------------------------------------------------
+[ToString](Note.ToString)                              | string                 | Return A string representing the note's instance state.
+[GetNoteNameByNotePitch](Note.GetNoteNameByNotePitch)  | [NoteName](NoteName)   | Returns the note name which corresponds to the given note pitch.
