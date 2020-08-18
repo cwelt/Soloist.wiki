@@ -6,18 +6,23 @@
 ***
 
 ## Summary 
-Represents a single musical note instance.  
-Each note is represented by a note [duration](IDuration)
-and an absolute [pitch](NotePitch),  
-which also determines it's [name](NoteName). 
+Represents a single musical chord instance.  
+Each chord is represented by a chord [root](NoteName), a [chord type](ChordType) and a chord [duration](IDuration).
 
 ## Defintion
 ```C#
 public interface INote
 {
-    NoteName? Name { get; }
-    NotePitch Pitch { get; }
-    IDuration Duration { get; }
+    // properties 
+    NoteName ChordRoot { get; }
+    ChordType ChordType { get; }
+    IDuration Duration { get; set; }
+
+    // methods 
+    IEnumerable<NotePitch> GetArpeggioNotes(int minOctave, int maxOctave);
+    IEnumerable<NotePitch> GetArpeggioNotes(NotePitch minPitch, NotePitch maxPitch);
+    IEnumerable<NotePitch> GetScaleNotes(int minOctave, int maxOctave);
+    IEnumerable<NotePitch> GetScaleNotes(NotePitch minPitch, NotePitch maxPitch);
 }
 ```
 ***
@@ -25,6 +30,6 @@ public interface INote
 ## Properties 
 Property Name | Type                   | Description   
 --------------| -----------------------|---------------------------------
-Name          | [NoteName](NoteName)   | The note's name (for example "A").
-Pitch         | [NotePitch](NotePitch) | The note's absolute pitch.
-Duration      | [IDuration](IDuration) | The note's duration.
+ChordRoot     | [NoteName](NoteName)   | Name of the note which is the root of the chord. 
+ChordType     | [ChordType](ChordType) | The chord's type.
+Duration      | [IDuration](IDuration) | The chord's duration.
