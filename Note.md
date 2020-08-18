@@ -63,5 +63,5 @@ Duration      | [IDuration](IDuration) | The note's duration.
 ## Methods
 Method Name                                            | Return Type            | Description   
 -------------------------------------------------------| -----------------------|---------------------------------------------------------------
-[ToString](Note.ToString)                              | string                 | Return A string representing the note's instance state.
+[ToString](Note.ToString)                              | string                 | Returns A string representing the note's instance state.
 [GetNoteNameByNotePitch](Note.GetNoteNameByNotePitch)  | [NoteName](NoteName)   | Returns the note name which corresponds to the given note pitch.
