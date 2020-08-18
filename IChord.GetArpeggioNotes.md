@@ -1,4 +1,4 @@
-# [IChord](IChord).GetScaleNotes Method 
+# [IChord](IChord).GetArpeggioNotes Method 
 
 **Namespace**: [CW.Soloist.CompositionService.MusicTheory](CW.Soloist.CompositionService.MusicTheory)  
 **Assembly**:  CW.Soloist.CompositionService.dll
