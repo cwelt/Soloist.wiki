@@ -39,7 +39,6 @@ internal class Bar : IBar
     public override string ToString() { ... } 
 }
 ```
-***
 
 ## Properties 
 Property Name | Type                      | Description   
