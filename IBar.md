@@ -6,7 +6,8 @@
 ***
 
 ## Summary 
-Represents a single musical bar in a musical piece. 
+Represents a single musical bar in a musical piece.
+   
 Each bar contains the following properties:
 *  [time signature](IDuration) which represents the number of beats in the bar and the duration of each beat. 
 *  List of [chords](IChord) which represent the harmony in the current bar.
